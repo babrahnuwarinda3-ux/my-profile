@@ -1,0 +1,40 @@
+.queen{
+    width: 475px;
+    height:150px;
+    background-color: darkgray;
+    margin: auto;
+    margin-bottom: 40px;
+    padding-top: 80px;
+    padding-left:40px;
+}
+.king{
+    width: 250px;
+    height: 150px;
+    background-color: brown;
+    margin: auto;
+    margin-bottom: 30px;
+}
+.prince{
+    width: 250px;
+    height:150px ;
+    background-color: bisque;
+    margin: auto;
+    margin-bottom:25px ;
+}
+.princess{
+    width:500px ;
+    height: 80px;
+    background-color: aqua;
+    margin: auto;
+    margin-bottom: 40px;
+}
+.num{
+    background-color: blue;
+}
+.tag{
+     background-color: blue;
+}
+.raw{
+      background-color: blue;
+}
+
